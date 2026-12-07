@@ -27,4 +27,4 @@ Research and projects on AI, code, finance and maths.
 
 ### Elsewhere
 
-[X](https://x.com/nitsuguaAI) · [LinkedIn](https://www.linkedin.com/in/augustin-grudet)
+[ogustain.com](https://ogustain.com) · [X](https://x.com/nitsuguaAI) · [LinkedIn](https://www.linkedin.com/in/augustin-grudet)
