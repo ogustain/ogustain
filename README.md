@@ -15,6 +15,8 @@ Research and projects on AI, code, finance and maths.
 ### Maths and ML
 
 - **CNN**: LeNet written from scratch in Java, to understand image classification down to the last convolution. `private`
+- **TIPE 5/2**: a neural network written from scratch in NumPy, trained on MNIST and on noisy polynomial regression. Prépa research project. `private`
+- **TIPE 3/2**: blackjack with Monte Carlo, Q-learning and SARSA, to recover the basic strategy table of *Beat the Dealer*. Prépa research project. `private`
 
 ### Code
 
