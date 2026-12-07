@@ -5,7 +5,8 @@ Research and projects on AI, code, finance and maths.
 ### AI and agents
 
 - **harness**: one reproducible OpenCode + Superset agent setup for every machine and project. `private`
-- **Internship**: self-hosted agents for my internship search: overnight offer collection, an applications dashboard and a coach for online tests and interviews. `private`
+- **Agents on my home server**: an OpenBot team on a Debian box I run myself. I only talk to Alfred, who delegates to sandboxed specialists held to a shared standard. `private`
+- **Internship**: two of those specialists, for my internship search: overnight offer collection, an applications dashboard and a coach for online tests and interviews. `private`
 - [**opencode-reader**](https://github.com/ogustain/opencode-reader): read EPUBs in OpenCode, with reading positions synced to a BOOX e-reader.
 
 ### Finance
