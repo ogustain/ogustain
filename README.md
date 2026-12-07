@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Augustin Grudet: AI, code, finance, maths. A Clifford strange attractor drawn in cobalt ASCII." width="100%">
+<img src="assets/attractor.svg" alt="Augustin Grudet: AI, code, finance, maths. A Clifford strange attractor drawn in cobalt ASCII." width="100%">
 
 Research and projects on AI, code, finance and maths.
 
